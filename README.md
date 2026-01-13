@@ -31,9 +31,13 @@ Spring: Sweater (52), Shorts (47), Blouse (46)
 Summer: Pants (50), Dress (47), Jewelry (47)
 
 ### 4. Most popular colors by season:
+
 Fall: Magenta (50), Yellow (50), Olive (47)
+
 Winter: Green (50), Yellow (46), Peach/Pink (45)
+
 Spring: Olive (52), Gray (48), Teal (46)
+
 Summer: Silver (59), Teal (49), Blue (46)
 
 Recommendation: Tailor inventory seasonally — e.g., stock more jackets and warm accessories for Fall, sunglasses and pants for Winter, sweaters for Spring, and lightweight items like dresses and jewelry for Summer. Color preferences should also guide selections (e.g., prioritize Silver in Summer, Olive in Spring/Fall).
