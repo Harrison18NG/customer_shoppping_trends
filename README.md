@@ -21,6 +21,7 @@ Recommendation: The store should prioritize stocking more male clothing and acce
 ### 3. Seasonal Purchase Trends
 
 Most purchased items by season (top highlights):
+
 Fall: Jacket (54 purchases), Hat (50), Handbag (48)
 
 Winter: Sunglasses (52), Pants (51), Shirt (50)
